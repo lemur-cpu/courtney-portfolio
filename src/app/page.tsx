@@ -15,9 +15,9 @@ export default function Home() {
           role="AI Software Engineer"
           year="2026–Present"
           outcome="AI agent systems for security operators — production desktop product work."
-          imageSrc="/images/autonomous-cyber.jpg"
-          imageAlt="Abstract network visual for Autonomous Cyber"
-          objectFit="cover"
+          imageSrc="/images/autonomous-cyber.png"
+          imageAlt="Autonomous Cyber"
+          objectFit="contain"
         />
         <ProjectCard
           title="Wayfair — Project Shopping"
