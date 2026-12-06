@@ -14,10 +14,10 @@ export default function Home() {
           title="Autonomous Cyber"
           role="AI Software Engineer"
           year="2026–Present"
-          outcome="Offensive cyber platform — desktop agent product for security operators."
-          imageSrc="/images/fuzz-e.png"
-          imageAlt="FUZZ-E — Autonomous Cyber product"
-          objectFit="contain"
+          outcome="AI agent systems for security operators — production desktop product work."
+          imageSrc="/images/autonomous-cyber.jpg"
+          imageAlt="Abstract network visual for Autonomous Cyber"
+          objectFit="cover"
         />
         <ProjectCard
           title="Wayfair — Project Shopping"
