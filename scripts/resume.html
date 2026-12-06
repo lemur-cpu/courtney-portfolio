@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Courtney Quinn — Resume</title>
+  <style>
+    @page { size: letter; margin: 0.45in 0.6in; }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: #111;
+      font-size: 9.75pt;
+      line-height: 1.28;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    h1 {
+      margin: 0 0 2px;
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .contact {
+      margin: 0 0 8px;
+      font-size: 9pt;
+      color: #333;
+    }
+    .contact a { color: #111; text-decoration: none; }
+    h2 {
+      margin: 8px 0 4px;
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-bottom: 1px solid #111;
+      padding-bottom: 1px;
+    }
+    .summary { margin: 0 0 2px; }
+    .job { margin: 0 0 7px; }
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+    }
+    .role { font-weight: 700; }
+    .dates { white-space: nowrap; font-size: 9.5pt; color: #333; }
+    .org { margin: 1px 0 4px; color: #333; }
+    ul {
+      margin: 0;
+      padding-left: 16px;
+    }
+    li { margin: 0 0 2px; }
+    .edu-row, .project {
+      margin: 0 0 6px;
+    }
+    .project-title { font-weight: 700; }
+    .skills p { margin: 0 0 3px; }
+    .skills strong { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Courtney Quinn</h1>
+  <p class="contact">
+    Denver, CO —
+    <a href="mailto:courtney.quinn320@gmail.com">courtney.quinn320@gmail.com</a> —
+    <a href="https://github.com/lemur-cpu">github.com/lemur-cpu</a> —
+    <a href="https://courtneyquinn.dev/">courtneyquinn.dev</a>
+  </p>
+
+  <h2>Summary</h2>
+  <p class="summary">
+    AI software engineer building agent systems and production AI into products.
+    Full-stack background across React, TypeScript, Node.js, GraphQL, and Python —
+    end-to-end ownership and reliability.
+  </p>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="role">AI Software Engineer</div>
+      <div class="dates">Aug 2026 – Present</div>
+    </div>
+    <div class="org">Autonomous Cyber — Denver, CO</div>
+    <ul>
+      <li>Build AI agent systems for security operators on a production desktop product.</li>
+      <li>Ship model routing, evaluation, and operator-facing agent workflows under production constraints.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="role">Software Engineer I</div>
+      <div class="dates">Jul 2025 – Jul 2026</div>
+    </div>
+    <div class="org">Wayfair — Project Shopping Platform — Boston, MA</div>
+    <ul>
+      <li>Owned production features end-to-end across React, TypeScript, Node.js, and GraphQL — collaboration workflows, permissions, and project lifecycle tooling.</li>
+      <li>Designed GraphQL APIs and backend services (schema, resolvers, backwards-compatible evolution); added Datadog observability and Cypress/Playwright coverage.</li>
+      <li>Supported scaling from 35 to 400+ new users/day and 6,000+ projects in two weeks (+74% WoW), contributing to $42.6M in project-attributed revenue.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="role">Full Stack Software Engineer Intern</div>
+      <div class="dates">Jun – Aug 2024</div>
+    </div>
+    <div class="org">Wayfair — Boston, MA</div>
+    <ul>
+      <li>Designed backend APIs for scalable metadata backfill; built internal React/Node tooling adopted by downstream teams.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="role">Software Engineering Intern</div>
+      <div class="dates">Jun – Aug 2023</div>
+    </div>
+    <div class="org">Naval Warfare Center</div>
+    <ul>
+      <li>Built SQL storage/retrieval for mission-critical environments; automated ingestion from distributed operational data sources.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-header">
+      <div class="role">Machine Learning Fellow</div>
+      <div class="dates">Apr – Sep 2024</div>
+    </div>
+    <div class="org">Break Through Tech AI (Cornell Tech)</div>
+    <ul>
+      <li>Built and evaluated ML pipelines on real-world datasets using feature engineering and calibration techniques.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="project">
+    <div class="project-title">PrecedentIQ — ML Inference and Retrieval Platform</div>
+    Full-stack ML system: FastAPI backend, calibrated XGBoost (AUC 0.6735), hybrid retrieval (Qdrant, BM25, rank fusion) over 2,000+ documents.
+  </div>
+  <div class="project">
+    <div class="project-title">Boston Logistics Simulator — Geospatial Optimization Platform</div>
+    Routing/simulation over an 11,400-node OSMnx graph (sub-1.5s); XGBoost risk scoring (AUC-ROC 0.9982) with SHAP to a React/Mapbox frontend.
+  </div>
+  <div class="project">
+    <div class="project-title">Flare — iOS Health Tracking App</div>
+    SwiftUI chronic-condition tracker — sub-15s logging, offline-first SwiftData + CloudKit, on-device trends, no backend dependency.
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu-row">
+    <div class="job-header">
+      <div class="role">Virginia Polytechnic Institute and State University</div>
+      <div class="dates">May 2025</div>
+    </div>
+    <div class="org">B.S. Computer Science, Cum Laude</div>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <p><strong>Languages:</strong> TypeScript, JavaScript, Python, Ruby, SQL, Java, C++</p>
+    <p><strong>Frontend:</strong> React, Next.js, SwiftUI, GraphQL, REST, WCAG &nbsp;|&nbsp; <strong>Backend:</strong> Node.js, FastAPI, MCP, async processing</p>
+    <p><strong>AI &amp; Agents:</strong> LLM agents, local models, model routing &amp; eval, XGBoost, SHAP, vector search</p>
+    <p><strong>Data &amp; Infra:</strong> PostgreSQL, MySQL, Qdrant, Firebase · Docker, CI/CD, Datadog, Cypress, Playwright</p>
+  </div>
+</body>
+</html>
