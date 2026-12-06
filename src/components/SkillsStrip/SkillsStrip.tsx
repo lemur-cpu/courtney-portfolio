@@ -22,7 +22,6 @@ const SKILLS = [
       "LLM agents",
       "Local / on-device models",
       "Model routing & eval",
-      "Speech (ASR)",
     ],
   },
   {
@@ -35,13 +34,12 @@ const SKILLS = [
       "AWS",
       "Docker",
       "Kubernetes",
-      "SSH / WinRM",
       "CI/CD (Buildkite, Jenkins)",
     ],
   },
   {
     category: "TOOLS",
-    items: ["Git", "Figma", "Datadog", "Cypress", "Playwright", "VS Code APIs"],
+    items: ["Git", "Figma", "Datadog", "Cypress", "Playwright"],
   },
   {
     category: "MACHINE LEARNING",
